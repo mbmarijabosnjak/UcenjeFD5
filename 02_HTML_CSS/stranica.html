@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Učenje HTML-a - Osnove</title>
+</head>
+<body>
+
+    <header>
+        <h1>Učenje HTML-a</h1>
+        <p>Vodič kroz osnove strukture web stranica.</p>
+        <nav aria-label="Glavna navigacija">
+            <ul>
+                <li><a href="#uvod">Što je HTML?</a></li>
+                <li><a href="#elementi">Osnovni elementi</a></li>
+                <li><a href="#tablica">Pregled oznaka</a></li>
+                <li><a href="#kontakt">Kratki kviz</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="uvod">
+            <h2>Što je HTML?</h2>
+            <p><strong>HTML</strong> (<em>HyperText Markup Language</em>) je standardni jezik za označavanje koji se koristi za izradu web stranica.</p>
+            <p>On definira strukturu i sadržaj stranice pomoću različitih elemenata i oznaka (tagova).</p>
+        </section>
+
+        <section id="elementi">
+            <h2>Osnovni elementi u HTML5</h2>
+            <article>
+                <h3>Semantičke oznake</h3>
+                <p>Semantički HTML jasno opisuje svoje značenje pregledniku i programeru. Primjeri uključuju:</p>
+                <ul>
+                    <li><code>&lt;header&gt;</code> – zaglavlje stranice ili sekcije</li>
+                    <li><code>&lt;nav&gt;</code> – navigacijski izbornik</li>
+                    <li><code>&lt;main&gt;</code> – glavni sadržaj dokumenta</li>
+                    <li><code>&lt;footer&gt;</code> – podnožje stranice</li>
+                </ul>
+            </article>
+
+            <article>
+                <h3>Koraci za izradu prve stranice</h3>
+                <ol>
+                    <li>Otvorite uređivač teksta (npr. Notepad ili VS Code).</li>
+                    <li>Napišite osnovnu HTML5 strukturu.</li>
+                    <li>Spremite datoteku s nastavkom <code>.html</code>.</li>
+                    <li>Otvorite datoteku u web pregledniku.</li>
+                </ol>
+            </article>
+        </section>
+
+        <section id="tablica">
+            <h2>Pregled čestih oznaka</h2>
+            <table>
+                <caption>Najčešće korištene HTML oznake</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Oznaka</th>
+                        <th scope="col">Opis</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><code>&lt;h1&gt; - &lt;h6&gt;</code></td>
+                        <td>Naslovi različitih razina važnosti</td>
+                    </tr>
+                    <tr>
+                        <td><code>&lt;p&gt;</code></td>
+                        <td>Odlomak teksta</td>
+                    </tr>
+                    <tr>
+                        <td><code>&lt;a&gt;</code></td>
+                        <td>Poveznica (link) na drugu stranicu</td>
+                    </tr>
+                    <tr>
+                        <td><code>&lt;img&gt;</code></td>
+                        <td>Umetanje slike (zahtijeva <code>src</code> i <code>alt</code> atribute)</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="kontakt">
+            <h2>Provjerite svoje znanje</h2>
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Brzi upitnik</legend>
+                    
+                    <p>
+                        <label for="ime">Vaše ime:</label>
+                        <input type="text" id="ime" name="ime" required>
+                    </p>
+
+                    <p>
+                        <label for="razina">Trenutna razina znanja:</label>
+                        <select id="razina" name="razina">
+                            <option value="pocetnik">Početnik</option>
+                            <option value="srednje">Srednja razina</option>
+                            <option value="napredno">Napredno</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="poruka">Što želite sljedeće naučiti?</label><br>
+                        <textarea id="poruka" name="poruka" rows="4" cols="40"></textarea>
+                    </p>
+
+                    <p>
+                        <button type="submit">Pošalji odgovore</button>
+                    </p>
+                </fieldset>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <hr>
+        <p>&copy; 2026 Učenje HTML-a. Sva prava pridržana.</p>
+    </footer>
+
+</body>
+</html>
