@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vježba: Osnovne HTML5 oznake i atributi</title>
+</head>
+<body>
+
+    <!-- 1. Zaglavlje i navigacija -->
+    <header>
+        <h1>Dobrodošli na moju prvu HTML5 stranicu</h1>
+        <p>Ovo je primjer stranice izrađene isključivo pomoću <strong>čistog HTML-a</strong>, bez ikakvog CSS oblikovanja.</p>
+        
+        <nav>
+            <ul>
+                <li><a href="#tekst">Tekstualne oznake</a></li>
+                <li><a href="#liste">Liste</a></li>
+                <li><a href="#mediji">Slike i poveznice</a></li>
+                <li><a href="#tablica">Tablica</a></li>
+                <li><a href="#forma">Kontakt forma</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <hr>
+
+    <!-- Glavni sadržaj stranice -->
+    <main>
+
+        <!-- 2. Sekcija za oblikovanje teksta -->
+        <section id="tekst">
+            <h2>1. Rad s tekstom</h2>
+            <p>Ovo je običan odlomak (paragraf). U njemu možemo koristiti oznake poput <strong>podebljanog teksta</strong> za važnost ili <em>kurziva</em> za naglašavanje.</p>
+            <p>Također možemo dodati <mark>označeni tekst</mark>, <small>sitni tekst</small> ili kemijsku formulu poput H<sub>2</sub>O i matematičku potenciju poput 10<sup>2</sup>.</p>
+            <blockquote cite="https://wikipedia.org">
+                "HTML je temelj svake web stranice i određuje njezinu strukturu."
+            </blockquote>
+        </section>
+
+        <hr>
+
+        <!-- 3. Sekcija za liste -->
+        <section id="liste">
+            <h2>2. Uređene i neuređene liste</h2>
+            
+            <h3>Neuređena lista (namirnice):</h3>
+            <ul>
+                <li>Kruh</li>
+                <li>Mlijeko</li>
+                <li>Voće</li>
+            </ul>
+
+            <h3>Uređena lista (koraci za učenje weba):</h3>
+            <ol>
+                <li>Naučiti strukturu HTML5 dokumenta</li>
+                <li>Savladati osnovne oznake i atribute</li>
+                <li>Krenuti s učenjem CSS-a</li>
+            </ol>
+        </section>
+
+        <hr>
+
+        <!-- 4. Sekcija za slike i poveznice (primjer važnih atributa) -->
+        <section id="mediji">
+            <h2>3. Slike i poveznice (Atributi)</h2>
+            <p>
+                Posjeti <a href="https://mozilla.org" target="_blank" rel="noopener noreferrer" title="Otvori MDN dokumentaciju">MDN Web Docs</a> za detaljnu dokumentaciju. 
+                <em>(Ovdje koristimo atribute <code>href</code>, <code>target</code>, <code>rel</code> i <code>title</code>).</em>
+            </p>
+
+            <!-- Primjer slike s atributima src, alt, width i height -->
+            <figure>
+                <img src="https://placeholder.com" alt="Primjer sive pravokutne slike dimenzija 400x200 piksela" width="400" height="200">
+                <figcaption>Slika 1: Prikaz korištenja <code>img</code> oznake s obaveznim <code>alt</code> atributom.</figcaption>
+            </figure>
+        </section>
+
+        <hr>
+
+        <!-- 5. Sekcija za tablice -->
+        <section id="tablica">
+            <h2>4. Prikaz podataka u tablici</h2>
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Oznaka</th>
+                        <th>Značenje</th>
+                        <th>Česti atributi</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><code>&lt;a&gt;</code></td>
+                        <td>Poveznica (link)</td>
+                        <td><code>href</code>, <code>target</code></td>
+                    </tr>
+                    <tr>
+                        <td><code>&lt;img&gt;</code></td>
+                        <td>Slika</td>
+                        <td><code>src</code>, <code>alt</code>, <code>width</code></td>
+                    </tr>
+                    <tr>
+                        <td><code>&lt;input&gt;</code></td>
+                        <td>Polje za unos</td>
+                        <td><code>type</code>, <code>name</code>, <code>placeholder</code></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <hr>
+
+        <!-- 6. Sekcija za forme -->
+        <section id="forma">
+            <h2>5. Jednostavna kontakt forma</h2>
+            <form action="#" method="post">
+                <p>
+                    <label for="ime">Vaše ime:</label><br>
+                    <input type="text" id="ime" name="ime" placeholder="Unesite ime..." required>
+                </p>
+
+                <p>
+                    <label for="email">Vaš e-mail:</label><br>
+                    <input type="email" id="email" name="email" placeholder="primjer@domena.hr" required>
+                </p>
+
+                <p>
+                    <label for="tema">Tema poruke:</label><br>
+                    <select id="tema" name="tema">
+                        <option value="pitanje">Pitanje o HTML-u</option>
+                        <option value="prijedlog">Prijedlog</option>
+                        <option value="ostalo">Ostalo</option>
+                    </select>
+                </p>
+
+                <p>
+                    <label for="poruka">Poruka:</label><br>
+                    <textarea id="poruka" name="poruka" rows="4" cols="40" placeholder="Napišite svoju poruku ovdje..."></textarea>
+                </p>
+
+                <p>
+                    <input type="checkbox" id="uvjeti" name="uvjeti" required>
+                    <label for="uvjeti">Slažem se s uvjetima korištenja</label>
+                </p>
+
+                <button type="submit">Pošalji poruku</button>
+                <button type="reset">Obriši unos</button>
+            </form>
+        </section>
+
+    </main>
+
+    <hr>
+
+    <!-- 7. Podnožje stranice -->
+    <footer>
+        <p>&copy; 2026 Moja vježba iz HTML5. Sva prava pridržana.</p>
+    </footer>
+
+</body>
+</html>
