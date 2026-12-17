@@ -10,7 +10,7 @@ body{
 }
 
 div#sadrzaj{
-    
+
 }
 
 
@@ -22,4 +22,13 @@ div#sadrzaj{
 }
 
 
+code{
+    font-weight: bold;
+    font-size: 1.7rem;
+}
 
+
+
+pre{
+    color: green;
+}

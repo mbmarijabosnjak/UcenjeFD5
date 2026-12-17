@@ -1,0 +1,96 @@
+ 
+    body {
+      color: #1a202c;
+      font: 400 16px/1.6 system-ui, sans-serif;
+      font-family: "Segoe UI", Roboto, sans-serif;
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 400;
+      font-variant: normal;
+      font-kerning: auto;
+      font-language-override: normal;
+      font-optical-sizing: auto;
+      font-palette: normal;
+      font-size-adjust: none;
+      font-smooth: auto;
+      font-stretch: normal;
+      font-synthesis: weight style small-caps;
+      font-synthesis-small-caps: auto;
+      font-synthesis-style: auto;
+      font-synthesis-weight: auto;
+      font-variant-alternates: normal;
+      font-variant-caps: normal;
+      font-variant-east-asian: normal;
+      font-variant-emoji: normal;
+      font-variant-ligatures: common-ligatures;
+      font-variant-numeric: normal;
+      font-variant-position: normal;
+      font-variation-settings: normal;
+      text-align: left;
+      text-align-last: auto;
+      text-justify: auto;
+      text-rendering: optimizeLegibility;
+      line-height: 1.6;
+      letter-spacing: 0.2px;
+      word-spacing: 1px;
+      white-space: normal;
+      white-space-collapse: collapse;
+      word-break: normal;
+      hanging-punctuation: none;
+      hyphenate-character: auto;
+      hyphenate-limit-chars: auto;
+      hyphens: manual;
+      line-break: auto;
+      text-autospace: no-autospace;
+      text-wrap: wrap;
+      text-wrap-mode: wrap;
+      text-wrap-style: auto;
+      direction: ltr;
+      unicode-bidi: normal;
+      writing-mode: horizontal-tb;
+    }
+
+    h1 {
+      color: #003366;
+      text-transform: uppercase;
+      text-shadow: 1px 1px 2px #cbd5e1;
+      text-box: normal;
+      text-box-edge: auto;
+      text-box-trim: none;
+    }
+
+    p::first-letter {
+      initial-letter: 2;
+    }
+
+    .podcrtano {
+      text-decoration: underline wavy #0055aa 2px;
+      text-decoration-color: #0055aa;
+      text-decoration-line: underline;
+      text-decoration-skip-ink: auto;
+      text-decoration-style: wavy;
+      text-decoration-thickness: 2px;
+      text-underline-offset: 4px;
+      text-underline-position: under;
+    }
+
+    .naglasak {
+      text-emphasis: filled circle #cc0000;
+      text-emphasis-color: #cc0000;
+      text-emphasis-position: over right;
+      text-emphasis-style: filled circle;
+      text-indent: 20px;
+    }
+
+    .skraceno {
+      text-overflow: ellipsis;
+    }
+
+    .okomito {
+      writing-mode: vertical-rl;
+      text-orientation: mixed;
+    }
+
+    .skriveno {
+      visibility: visible;
+    }
