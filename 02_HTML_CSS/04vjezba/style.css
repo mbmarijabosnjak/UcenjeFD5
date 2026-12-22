@@ -1,0 +1,74 @@
+body{
+    background-color: antiquewhite;
+}
+
+
+.desno{
+    float:left;
+}
+
+.clear{
+clear: both;
+
+}
+
+
+#izbornik{
+
+  display: flex;  
+  list-style-type: none;
+  gap: 20px;
+  
+}
+
+#izbornik > li{
+    /* border:  1px solid blue; */
+    padding: 20px;
+}
+
+#izbornik > li > a{
+    text-decoration: none;
+    color: black;
+    font-family:  sans-serif;
+}
+#izbornik > li > a:hover{
+    border-bottom: 4px solid orange;
+    
+}
+/*  AI css za primjer float */
+
+  <style>
+    .okvir {
+      max-width: 520px;
+      padding: 16px;
+      border: 2px solid #cbd5e1;
+      font-family: sans-serif;
+      line-height: 1.5;
+    }
+
+    .kutija {
+      float: left;
+      width: 120px;
+      height: 90px;
+      margin: 0 16px 8px 0;
+      background-color: #2563eb;
+      color: #ffffff;
+      text-align: center;
+      line-height: 90px;
+      font-weight: bold;
+    }
+
+    .cisti {
+      clear: both;
+      margin-top: 12px;
+      padding: 10px;
+      background-color: #f1f5f9;
+    }
+  </style>
+
+  /* AI primjer za flex */
+
+  
+<div class="red"> <div class="kartica">Stavka 1</div> <div class="kartica">Stavka 2</div> <div class="kartica">Stavka 3</div> </div>
+.kartica { flex: 1; padding: 20px 12px; background-color: #2563eb; color: #ffffff; text-align: center; font-weight: bold; border-radius: 6px; } </style>
+
